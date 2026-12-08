@@ -138,4 +138,5 @@ Compare your answers with a labmate's, or give them to the AI examiner in "mode:
 Examples 1 and 2 were graded from the full papers, appendices included, on 26 November 2026. The objective and graph sections were added on 1 December 2026 after re-reading the relevant passages. The links were checked on 3 December 2026. The grades are one reader's judgement against this manual's why questions, not a verdict on the papers' value. If you disagree with a grade, say which table changes it; that disagreement is the skill being trained.
 
 ---
-[Back to the start](../README.md)
+
+Previous: [Lookup manual](06-lookup-manual.md) · [Contents](../README.md#the-chapters) · Next: [Commenter probes](08-commenter-probes.md)

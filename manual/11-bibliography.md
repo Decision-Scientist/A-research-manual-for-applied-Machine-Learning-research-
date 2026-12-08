@@ -1,6 +1,6 @@
 # Bibliography
 
-These are free guides to doing and writing machine learning (ML) research that you can read alongside this manual. The sources behind individual chapters are listed in those chapters: The why questions, the Lookup manual, Why a graph?, Working with AI and Reading a paper each carry their own references.
+These are free guides to doing and writing machine learning (ML) research that you can read alongside this manual. The sources behind individual chapters are listed in those chapters: [The why questions](02-the-why-questions.md), the [Lookup manual](06-lookup-manual.md), [Why a graph?](03-why-a-graph.md), [Working with AI](04-working-with-ai.md) and [Reading a paper](07-reading-a-paper.md) each carry their own references.
 
 None of these guides covers the objective with its constraints, the "Why a graph?" question, or ownership of AI-assisted work. For those, this manual and the papers cited in its chapters are the sources.
 
@@ -46,4 +46,5 @@ The rest are for when a particular question comes up.
 The lab's own reading lists are linked from the [README](../README.md).
 
 ---
-[Back to the start](../README.md)
+
+Previous: [Glossary](10-glossary.md) · [Contents](../README.md#the-chapters)

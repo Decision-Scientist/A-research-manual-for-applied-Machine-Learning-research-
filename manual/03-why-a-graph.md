@@ -126,4 +126,5 @@ Not every venue requires these controls, and researchers disagree on how much we
 ICML is the International Conference on Machine Learning; ICLR is the International Conference on Learning Representations.
 
 ---
-[Back to the start](../README.md)
+
+Previous: [The why questions](02-the-why-questions.md) · [Contents](../README.md#the-chapters) · Next: [Working with AI](04-working-with-ai.md)

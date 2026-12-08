@@ -51,4 +51,5 @@ A gain inside the seed spread is not a gain, and you should report it that way. 
 - **Model selection**: choose hyperparameters and the stopping epoch on validation data only.
 
 ---
-[Back to the start](../README.md)
+
+Previous: [Working with AI](04-working-with-ai.md) · [Contents](../README.md#the-chapters) · Next: [Lookup manual](06-lookup-manual.md)

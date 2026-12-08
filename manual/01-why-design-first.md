@@ -49,4 +49,5 @@ Writing is not packaging applied to finished work. Stating a claim in one senten
 AI tools can already write code, propose experiments and draft text, and they will get better at all three, including design. What they do not take over is responsibility. Someone has to decide that this claim is worth making, judge that the evidence is enough, and stand in front of an examiner and answer for it. The rest of this manual trains that.
 
 ---
-[Back to the start](../README.md)
+
+[Contents](../README.md#the-chapters) · Next: [The why questions](02-the-why-questions.md)

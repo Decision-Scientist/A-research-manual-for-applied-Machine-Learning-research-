@@ -1,6 +1,6 @@
 # AI examiner
 
-Paste the prompt below into the instructions of an AI project, then give it your ledger and your current draft or slides. It questions you the way a strict examiner would, one question at a time, and ends with the rows you still need.
+Give the prompt below to an AI assistant, either as the standing instructions of a project or as your first message. Then give it your ledger and your current draft or slides. It questions you the way a strict examiner would, one question at a time, and ends with the rows you still need.
 
 ## How to run a session
 
@@ -169,4 +169,5 @@ Be direct. Do not praise answers that are merely fluent.
 The AI finds gaps in what you showed it; it cannot see experiments you did not log or know your supervisor's priorities. Treat its gap list as a draft and confirm type (c) narrowings with your supervisor.
 
 ---
-[Back to the start](../README.md)
+
+Previous: [Commenter probes](08-commenter-probes.md) · [Contents](../README.md#the-chapters) · Next: [Glossary](10-glossary.md)
