@@ -79,9 +79,10 @@ Say what you did not test, then state the narrower claim you can defend: "We did
 
 ## References
 
-The published sources behind the eight questions are listed at the end of the Lookup manual, next to the entries that cite them.
+The published sources behind the eight questions are listed at the end of the [Lookup manual](06-lookup-manual.md#references), next to the entries that cite them.
 
 Stating objectives before comparing alternatives is an old idea from decision analysis. Two books develop it: Keeney, *Value-Focused Thinking: A Path to Creative Decisionmaking* (Harvard University Press, 1992), and Hammond, Keeney and Raiffa, *Smart Choices: A Practical Guide to Making Better Decisions* (1999). Neither is about machine learning, and neither is free online. The four consequences listed under "The objective comes first" are this manual's own application of the idea.
 
 ---
-[Back to the start](../README.md)
+
+Previous: [Why design first](01-why-design-first.md) · [Contents](../README.md#the-chapters) · Next: [Why a graph?](03-why-a-graph.md)

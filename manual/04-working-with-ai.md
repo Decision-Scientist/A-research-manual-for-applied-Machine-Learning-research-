@@ -169,4 +169,5 @@ None of these gives a template for designing or defending a machine learning exp
 The worked case, the prompts and the delegation table are this manual's own proposals.
 
 ---
-[Back to the start](../README.md)
+
+Previous: [Why a graph?](03-why-a-graph.md) · [Contents](../README.md#the-chapters) · Next: [Floor](05-floor.md)

@@ -4,7 +4,7 @@ Last revised: 3 December 2026. Changes are listed in [CHANGELOG.md](CHANGELOG.md
 
 ## What this is
 
-This manual writes down a few research skills that are normally learned without being written down: how to design a study, check a result, and defend a claim. In this lab you learn them in seminars and through mentoring, by presenting, being questioned, and revising. Ideally you would acquire them there, without any manual. This document belongs to that same kind of learning and does not replace it.
+This manual writes down a few research skills that are normally learned without being written down: how to design a study, check a result, and defend a claim. In this lab you learn them in seminars and through mentoring, by presenting, being questioned, and revising. Ideally you would acquire them there, without any manual. This manual belongs to that same kind of learning and does not replace it.
 
 It works through the "why" questions an examiner asks about a machine learning (ML) paper or thesis. Weekly seminar reports are early versions of the same argument, so use it from your first report.
 
@@ -55,5 +55,12 @@ The manual is a set of Markdown files in `manual/`. Read the first four once, ab
 | [templates/ledger.md](templates/ledger.md), [templates/ledger.csv](templates/ledger.csv) | The claim and evidence ledger, empty, with the objective above it |
 | [templates/ai-use-log.md](templates/ai-use-log.md) | The weekly AI-use log |
 | [prompts/ai-examiner.txt](prompts/ai-examiner.txt) | The examiner prompt as plain text, to give to any AI assistant |
+
+## Using this repository
+
+- **To read:** click a chapter above. GitHub shows each file as a formatted page.
+- **To keep a copy:** use the green Code button and choose Download ZIP.
+- **To use with an AI assistant:** attach the chapter you need, or the whole `manual/` folder, and ask your question. For a rehearsal, give it `prompts/ai-examiner.txt`.
+- **To suggest a correction:** open an issue on this repository, naming the chapter and the sentence.
 
 AI tools are welcome at every step of this manual. The [Working with AI](manual/04-working-with-ai.md) chapter explains how to use them and still own every claim.

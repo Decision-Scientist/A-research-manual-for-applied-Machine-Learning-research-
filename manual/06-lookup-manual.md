@@ -163,4 +163,5 @@ These are the published sources behind the eight questions. Every link was opene
 Venue abbreviations: NeurIPS, Conference on Neural Information Processing Systems; ICLR, International Conference on Learning Representations; MLSys, Conference on Machine Learning and Systems; DARPA, Defense Advanced Research Projects Agency.
 
 ---
-[Back to the start](../README.md)
+
+Previous: [Floor](05-floor.md) · [Contents](../README.md#the-chapters) · Next: [Reading a paper](07-reading-a-paper.md)
