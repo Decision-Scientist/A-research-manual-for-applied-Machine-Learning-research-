@@ -67,8 +67,8 @@ AI tools are welcome at every step of this manual. The [Working with AI](manual/
 
 ## Authorship and licence
 
-**Author and maintainer:** [Decision-Scientist](https://github.com/Decision-Scientist), who chose the questions, directed every revision and answers for the content.
+**Author and maintainer:** Norimasa KOBAYASHI ([Decision-Scientist](https://github.com/Decision-Scientist) on GitHub), who chose the questions, directed every revision and answers for the content.
 
 **How it was written:** the text was drafted and revised with Claude, an AI model made by Anthropic, over a long working conversation. Links and bibliographic details were checked with the same tool. Most sources were read through automatic summaries, and each chapter says at what level its sources were checked. Claude is not listed as an author, for the reason this manual gives its readers: an author is someone who can answer for the work.
 
-**Licence:** the text, the templates and the examiner prompt are offered under the Creative Commons Attribution 4.0 International licence (CC BY 4.0). You may copy and adapt them, including for your own lab, if you credit this repository. The full terms are in the [LICENSE](LICENSE) file and at <https://creativecommons.org/licenses/by/4.0/>.
+**Licence:** the text, the templates and the examiner prompt are offered under the Creative Commons Attribution 4.0 International licence (CC BY 4.0). You may copy and adapt them, including for your own lab, if you credit the author and this repository (see [CITATION.cff](CITATION.cff)). The full terms are in the [LICENSE](LICENSE) file and at <https://creativecommons.org/licenses/by/4.0/>.
