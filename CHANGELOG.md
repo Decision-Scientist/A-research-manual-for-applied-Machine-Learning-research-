@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-08 (public release)
+
+- Repository made public.
+- Added the authorship statement and the CC BY 4.0 licence.
+
 ## 2026-12-08 (later)
 
 - Linked the Glossary and Commenter probes tables to the chapters and Lookup entries they name.
