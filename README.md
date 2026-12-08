@@ -64,3 +64,11 @@ The manual is a set of Markdown files in `manual/`. Read the first four once, ab
 - **To suggest a correction:** open an issue on this repository, naming the chapter and the sentence.
 
 AI tools are welcome at every step of this manual. The [Working with AI](manual/04-working-with-ai.md) chapter explains how to use them and still own every claim.
+
+## Authorship and licence
+
+**Author and maintainer:** [Decision-Scientist](https://github.com/Decision-Scientist), who chose the questions, directed every revision and answers for the content.
+
+**How it was written:** the text was drafted and revised with Claude, an AI model made by Anthropic, over a long working conversation. Links and bibliographic details were checked with the same tool. Most sources were read through automatic summaries, and each chapter says at what level its sources were checked. Claude is not listed as an author, for the reason this manual gives its readers: an author is someone who can answer for the work.
+
+**Licence:** the text, the templates and the examiner prompt are offered under the Creative Commons Attribution 4.0 International licence (CC BY 4.0). You may copy and adapt them, including for your own lab, if you credit this repository. The full terms are in the `LICENSE` file.
