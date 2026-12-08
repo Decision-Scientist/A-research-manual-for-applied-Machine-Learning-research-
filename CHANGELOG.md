@@ -4,6 +4,7 @@
 
 - Repository made public.
 - Added the authorship statement and the CC BY 4.0 licence.
+- Repository renamed to `applied-ml-research-manual`; author named; citation file added.
 
 ## 2026-12-08 (later)
 

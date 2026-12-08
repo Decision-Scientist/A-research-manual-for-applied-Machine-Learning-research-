@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use or adapt this manual, please cite it as below."
+title: "Designing and Defending Applied ML Research"
+type: generic
+authors:
+  - family-names: Kobayashi
+    given-names: Norimasa
+repository-code: "https://github.com/Decision-Scientist/applied-ml-research-manual"
+license: CC-BY-4.0
+date-released: 2026-12-08
